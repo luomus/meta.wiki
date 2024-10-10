@@ -18,7 +18,7 @@
 * Adding an issue to a milestone
 * Adding a deadline to an issue
 * Adding a start date to an issue
-* Viewing ongoing issues
+* Viewing issues
   * Those I should work on
   * Those I should monitor the progress of
 * Changing the status of an issue
