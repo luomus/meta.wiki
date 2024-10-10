@@ -23,5 +23,5 @@
      * How to assign an issue to yourself
      * How to create my own project
   * Those I should monitor the progress of (set notifications?, created?, not in my personal project?):
-     * How to add notifications to an issue
+     * How to subscribe to an issue
 * Changing the status of an issue
