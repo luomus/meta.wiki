@@ -18,7 +18,8 @@
 * Adding an issue to a milestone
 * Adding a deadline to an issue
 * Adding a start date to an issue
-* Viewing issues:
+* Viewing, Searching, Browsing issues:
+* Connecting yourself to and issue:
   * Those I should work on (are assigned to me):
      * How to assign an issue to yourself
      * How to create my own project
