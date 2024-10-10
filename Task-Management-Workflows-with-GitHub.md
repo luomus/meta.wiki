@@ -13,4 +13,9 @@
 * Adding a label:
   * To an issue
   * To a repository
+* Adding an existing issue to a project
+* Adding an issue to a sprint
+* Adding an issue to a milestone
+* Adding a deadline to an issue
+* Adding a start date to an issue
 
