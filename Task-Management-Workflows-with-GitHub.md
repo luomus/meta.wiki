@@ -22,6 +22,6 @@
   * Those I should work on (are assigned to me):
      * How to assign an issue to yourself
      * How to create my own project
-  * Those I should monitor the progress of (set notifications?, created?, not in my personal project):
+  * Those I should monitor the progress of (set notifications?, created?, not in my personal project?):
      * How to add notifications to an issue
 * Changing the status of an issue
