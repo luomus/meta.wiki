@@ -21,4 +21,4 @@
 * Viewing ongoing issues
   * Those I should work on
   * Those I should monitor the progress of
-
+* Changing the status of an issue
