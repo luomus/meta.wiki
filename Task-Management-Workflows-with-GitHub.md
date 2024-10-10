@@ -18,7 +18,10 @@
 * Adding an issue to a milestone
 * Adding a deadline to an issue
 * Adding a start date to an issue
-* Viewing issues
-  * Those I should work on
-  * Those I should monitor the progress of
+* Viewing issues:
+  * Those I should work on (are assigned to me):
+     * How to assign an issue to yourself
+     * How to create my own project
+  * Those I should monitor the progress of (set notifications?, created?, not in my personal project):
+     * How to add notifications to an issue
 * Changing the status of an issue
