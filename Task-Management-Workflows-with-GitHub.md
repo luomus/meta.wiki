@@ -1,11 +1,13 @@
 # Group training for non-devs
 
 ## Topics
-
 * Creating an issue:
   * From a repository
   * From a project
   * From Slack
+* Adding a task list to an issues description
+  * Turning a task into an issue
+* 
 * Adding a sub-issue to a parent:
   * From the parent issue (Epic)
   * From the sub-issue
