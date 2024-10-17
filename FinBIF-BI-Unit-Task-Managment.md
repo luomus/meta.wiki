@@ -1,19 +1,19 @@
 # Checklist for creating an issue
 - [X] Title: 
-  - [X] Use title case (start with an uppercase letter but don't finish with a ".")
-  - [X] Use full imperative sentences that start with a verb (e.g., "Fix bug that causes problem")
+  - [X] Use title case (start with an uppercase letter but don't finish with a ".").
+  - [X] Use full imperative sentences that start with a verb (e.g., "Fix bug that causes problem").
   - [X] Be concise but as unambiguous as possible so that as much information can be gleaned from seeing title alone.
 - [X] Description:
-  - [X] Include a thorough description
-  - [X] Include any relevant links
-  - [X] Use formatting when appropriate: headers, lists, horizontal rules
+  - [X] Include a thorough description.
+  - [X] Include any relevant links.
+  - [X] Use formatting when appropriate: headers, lists, horizontal rules.
   - [X] Use checkboxes if the issue can be broken up into subunits in some-way (see also "sub-issues" below).
   - [X] Include use-cases if there are any.
 - [X] Assign the issue to someone (optional in the case of an Epic, see below). Assign to the person who will act on the issue (this can be you).
-- [X] Add labels (optional but recommended)
+- [X] Add labels (optional but recommended).
 - [X] Add a type to the issue. Add "Epic" if the task needs to be prioritised at the Backlog Refinement meeting; one of the other types otherwise.
-- [X] Add the issue to either the Tasks (or Epics if type=Epics) project (this is partially automated and will be fully automated soon(ish))
-- [X] Add the issue to other project(s) if appropriate
-- [X] Change the status (in project) if appropriate (change to "In Progress") if being worked on straight away.
-- [X]
+- [X] Add the issue to either the Tasks (or Epics if type=Epic) project (this is partially automated and will be fully automated soon(ish)).
+- [X] Add the issue to other project(s) if appropriate.
+- [X] Change the status (in project) if appropriate (e.g., change to "In Progress" if being worked on straight away).
+- [X] 
 - [X] Add an owner to the issue (often it will be you) under the Tasks project or the Epics (see below)
