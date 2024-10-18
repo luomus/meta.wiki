@@ -1,4 +1,5 @@
 # Checklist for creating an issue
+## All Issues
 - [X] Title: 
   - [X] Use title case (start with an uppercase letter but don't finish with a ".").
   - [X] Use full imperative sentences that start with a verb (e.g., "Fix bug that causes problem").
@@ -19,3 +20,10 @@
 - [X] Add the task to a Sprint (optional, although add to current sprint if the task is worked on straight away). 
 - [X] Add an owner to the issue (often it will be you) under the Tasks project or the Epics (see below).
 - [X] Add the task to a Milestone if it belongs to one (e.g., "release XX" if it planned for the next release of laji.fi or "Priodiversity" if it is part of the Priodiversity project.
+- [X] Add the task to a parent issue if it belongs to one (e.g., add the task to an "Epic" issue if appropriate).
+## Epics
+- [X] If the task needs to be prioritised in a Backlog Refinement meeting (it is a large task with subtasks or it is unknown how large it is). it should be given the type "Epic".
+- [X] Epics are added to the "Epics" project board.
+- [X] The status of a new Epic should be set to "New/Needs Prioritising" in the "Epics" project.
+## Tasks
+- [X] Tasks are any issue that is not an epic and should be given a
