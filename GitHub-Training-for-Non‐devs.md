@@ -2,9 +2,8 @@
 * Creating an issue:
   * From a repository
   * From a project
-  * From Slack
 * Adding a task list to an issues description
-  * Turning a task into an issue
+  * Turning a task into an sub-issue
 * Adding a sub-issue to a parent:
   * From the parent issue (Epic)
   * From the sub-issue
@@ -18,6 +17,9 @@
 * Adding a deadline to an issue
 * Adding a start date to an issue
 * Viewing, Searching, Browsing issues:
+  * In projects
+  * In repositories
+  * Your profile
 * Connecting yourself to and issue:
   * Those I should work on (are assigned to me):
      * How to assign an issue to yourself
