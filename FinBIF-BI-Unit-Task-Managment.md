@@ -10,7 +10,7 @@
   - [X] Use formatting when appropriate: headers, lists, horizontal rules.
   - [X] Use checkboxes if the issue can be broken up into subunits in some-way (see also "sub-issues" below).
   - [X] Include use-cases if there are any.
-- [X] Assign the issue to someone (optional in the case of an Epic, see below). Assign to the person who will act on the issue (this can be you).
+- [X] Assign the issue to someone (optional in the case of an Epic, or Tasks of type "Improvement" that are not part of an Epic; see below). Assign to the person who will act on the issue (this can be you).
 - [X] Add labels (optional but recommended). For example, add "quick" if the task will take less than a day and/or "urgent" if the task must be done in the next two weeks.
 - [X] Add a type to the issue. Add "Epic" if the task needs to be prioritised at the Backlog Refinement meeting; one of the other types otherwise.
 - [X] Add the issue to either the Tasks (or Epics if type=Epic) project (this is partially automated and will be fully automated soon(ish)).
@@ -34,5 +34,8 @@ Apart from an informative title and description other fields for Epics are initi
 - [X] Tasks should be added to the "Tasks" project"
 - [X] Bugs:
   - [X] Bugs should have their status set to "Backlog" (or "In Progress" if work begins immediately).
+- [X] Improvements:
+  - [X] Improvements that are not part of Epics can be left unassigned and...
+  - [X] if ready to be developed can have their status set to "Backlog". They can then be picked and self-assigned by developers when they are ree during a sprint.
 - [X] Other Tasks:
   - [X] All other tasks should initially enter the Tasks project with status "New/Needs Prioritising".
