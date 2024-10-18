@@ -26,7 +26,7 @@
 - [X] Epics are added to the "Epics" project board.
 - [X] The status of a new Epic should be set to "New/Needs Prioritising" in the "Epics" project.
 - [X] Epics can have sub-issues assigned to them that are of one or more of the non-Epic task types. Sub-issues can be created from checkboxes in the epic description if there are any.
-- [X] If the epic contains any "feature" type tasks it should preferable include "user stories" in the description.
+- [X] If the epic contains any "feature" type tasks it should preferably include "user stories" in the description.
 ***
 Apart from an informative title and description other fields for Epics are initially optional and can be added at Backlog Refinement or Scrum meetings. 
 ## Tasks
