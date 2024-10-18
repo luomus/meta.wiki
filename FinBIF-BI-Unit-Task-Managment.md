@@ -25,5 +25,13 @@
 - [X] If the task needs to be prioritised in a Backlog Refinement meeting (it is a large task with subtasks or it is unknown how large it is). it should be given the type "Epic".
 - [X] Epics are added to the "Epics" project board.
 - [X] The status of a new Epic should be set to "New/Needs Prioritising" in the "Epics" project.
+- [X] Epics can have sub-issues assigned to them that are of one or more of the non-Epic task types.
+***
+Apart from an informative title and description other fields for Epics are initially optional and can be added at Backlog Refinement or Scrum meetings. 
 ## Tasks
-- [X] Tasks are any issue that is not an epic and should be given a
+- [X] Tasks are any issue that is not an epic and should be given the type: Chore, Improvement, Refactor, Feature, or Bug.
+- [X] Tasks should be added to the "Tasks" project"
+- [X] Bugs:
+  - [X] Bugs should have their status set to "Backlog" (or "In Progress" if work begins immediately).
+- [X] Other Tasks:
+  - [X] All other tasks should initially enter the Tasks project with status "New/Needs Prioritising".
