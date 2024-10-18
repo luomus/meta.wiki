@@ -10,10 +10,12 @@
   - [X] Use checkboxes if the issue can be broken up into subunits in some-way (see also "sub-issues" below).
   - [X] Include use-cases if there are any.
 - [X] Assign the issue to someone (optional in the case of an Epic, see below). Assign to the person who will act on the issue (this can be you).
-- [X] Add labels (optional but recommended).
+- [X] Add labels (optional but recommended). For example, add "quick" if the task will take less than a day and/or "urgent" if the task must be done in the next two weeks.
 - [X] Add a type to the issue. Add "Epic" if the task needs to be prioritised at the Backlog Refinement meeting; one of the other types otherwise.
 - [X] Add the issue to either the Tasks (or Epics if type=Epic) project (this is partially automated and will be fully automated soon(ish)).
 - [X] Add the issue to other project(s) if appropriate.
 - [X] Change the status (in project) if appropriate (e.g., change to "In Progress" if being worked on straight away).
-- [X] 
-- [X] Add an owner to the issue (often it will be you) under the Tasks project or the Epics (see below)
+- [X] Add a Deadline if there is one.
+- [X] Add the task to a Sprint (optional, although add to current sprint if the task is worked on straight away). 
+- [X] Add an owner to the issue (often it will be you) under the Tasks project or the Epics (see below).
+- [X] Add the task to a Milestone if it belongs to one (e.g., "release XX" if it planned for the next release of laji.fi or "Priodiversity" if it is part of the Priodiversity project.
