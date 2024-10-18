@@ -20,7 +20,7 @@
   * In projects
   * In repositories
   * Your profile
-* Connecting yourself to and issue:
+* Connecting yourself to an issue:
   * Those I should work on (are assigned to me):
      * How to assign an issue to yourself
      * How to create my own project
