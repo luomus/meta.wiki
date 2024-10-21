@@ -39,3 +39,23 @@ Apart from an informative title and description other fields for Epics are initi
   - [X] if ready to be developed can have their status set to "Backlog". They can then be picked and self-assigned by developers when they are ree during a sprint.
 - [X] Other Tasks:
   - [X] All other tasks should initially enter the Tasks project with status "New/Needs Prioritising".
+
+# Lifecycle of an Epic
+```mermaid
+flowchart TD
+  CI((Create Issue)) --> |Set type to _Epic_| SNP[/"Status: New/Needs Prioritising"\]
+  subgraph EB [EPICS BOARD]
+    subgraph BR [Backlog Refinement Meeting]
+      SNP -->|Maybe worked on in future| IB[/Status: Icebox\] 
+      SNP -->|Set priority level| P[Priority Set]
+      SNP -->|Not an Epic| T[Set to Task type]
+    end
+    IB -->|If reassessed| SNP
+    subgraph SCRM [Scrum Meeting]
+      P --->|Maybe worked on in future| IB
+      P -->|Will be worked on| NU[/Status: Next Up\]
+      NU -->|Needs planning| PLN[/Status: Planning\]
+      PLN -->|Development starts| D[/Status: In Development\]
+    end
+  end
+```
